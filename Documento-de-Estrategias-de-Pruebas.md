@@ -1,0 +1,1 @@
+Nota: "Agregar documento de estrategias de pruebas"
