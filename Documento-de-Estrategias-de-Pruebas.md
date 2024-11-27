@@ -1,1 +1,1 @@
-Nota: "Agregar documento de estrategias de pruebas"
+Documento de Estrategia de Pruebas: [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EXRqd6bvB5hInoDOutddMaEBCFyEISNpD8HkhvO242v8Ig?e=b7JqYb)
