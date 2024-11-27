@@ -1,2 +1,3 @@
 * [Pruebas Exploratorias](https://github.com/jandres0322/MISW4103-Entrega-Final-Pruebas-Automatizadas-Grupo-10/wiki/Pruebas-Exploratorias)
 * [Documento Estrategias de Pruebas](https://github.com/jandres0322/MISW4103-Entrega-Final-Pruebas-Automatizadas-Grupo-10/wiki/Documento-de-Estrategias-de-Pruebas)
+* [Video](https://github.com/jandres0322/MISW4103-Entrega-Final-Pruebas-Automatizadas-Grupo-10/wiki/Video)
