@@ -1,1 +1,1 @@
-Welcome to the MISW4103-Entrega-Final-Pruebas-Automatizadas-Grupo-10 wiki!
+* [Pruebas Exploratorias](https://github.com/jandres0322/MISW4103-Entrega-Final-Pruebas-Automatizadas-Grupo-10/wiki/Pruebas-Exploratorias)
