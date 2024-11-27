@@ -1,1 +1,1 @@
-Nota: Agregar el excel con las pruebas exploratorias
+Documento de Pruebas Exploratorias: [Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/s_hernandezr2345_uniandes_edu_co/EY4p9dvUzJREk7NjlwGLzugBFjIMyC_Nng-vRIhVwKs9Nw?e=gMKb1f)
