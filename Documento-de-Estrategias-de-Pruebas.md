@@ -1,1 +1,1 @@
-Documento de Estrategia de Pruebas: [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/s_hernandezr2345_uniandes_edu_co/EXRqd6bvB5hInoDOutddMaEBCFyEISNpD8HkhvO242v8Ig?e=b7JqYb)
+Documento de Estrategia de Pruebas: [Documento](https://github.com/user-attachments/files/17967601/estrategia-pruebas.1.2.pdf)
